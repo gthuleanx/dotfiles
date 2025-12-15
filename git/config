@@ -1,0 +1,9 @@
+[init]
+	defaultBranch = master
+[core]
+	editor = nvim
+[user]
+	name = Thuleanx
+	email = thuleanx@tutanota.com
+[credential]
+	helper = store
